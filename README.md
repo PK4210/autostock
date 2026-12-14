@@ -3,10 +3,12 @@
 **Sistema de gestión en la nube para casas de repuestos de vehículos y talleres** (Paraguay).
 Ventas, stock, compras, caja, taller y facturación electrónica en una sola plataforma, que usan varios negocios a la vez.
 
-> 🔒 **Código privado.** Este repositorio es solo una presentación del proyecto. Demo disponible a pedido.
+> 🔒 **Código privado.** Este repositorio es solo una presentación del proyecto. Demo en vivo disponible a pedido.
 
-<!-- CAPTURA PRINCIPAL: punto de venta o dashboard -->
-<!-- ![AutoStock](./img/demo.gif) -->
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=18wnHCNdZnE"><img src="https://img.youtube.com/vi/18wnHCNdZnE/maxresdefault.jpg" alt="AutoStock: del mostrador al taller"></a>
+  <br><sub>▶️ <b>Demo:</b> del mostrador al taller (clic para ver en YouTube) · <a href="https://www.youtube.com/watch?v=RoL8zGnJEgg">versión vertical para celular</a></sub>
+</p>
 
 ---
 
@@ -27,12 +29,6 @@ Una casa de repuestos maneja miles de artículos, de muchas marcas, con varios p
 - 🏢 **Multi-negocio**: cada negocio entra por su propio dominio y tiene sus datos totalmente aislados; los módulos se activan según lo que contrata.
 - 🛠️ **Panel de plataforma** aparte para dar de alta negocios, dominios, módulos, roles y permisos.
 - 📱 Se instala como app (PWA) en celular o computadora.
-
-## Capturas
-
-_Próximamente._
-
-<!-- Agregar 3 o 4 capturas: punto de venta, inventario, dashboard, factura -->
 
 ## Arquitectura
 
